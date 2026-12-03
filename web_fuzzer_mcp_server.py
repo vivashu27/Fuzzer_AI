@@ -5,10 +5,10 @@ import os
 import re
 import httpx
 from typing import Optional, List
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 # Initialize MCP server
-mcp = FastMCP(name="web_fuzzer_AI")
+mcp = MCPServer(name="web_fuzzer_AI")
 
 RESULTS = []
 
